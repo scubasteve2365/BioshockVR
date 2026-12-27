@@ -1,0 +1,28 @@
+BioShock Remastered VR includes these parts. Their licences are in the licences folder.
+
+OpenXR loader 1.1.65, 32-bit (Khronos Group), unmodified
+  https://github.com/KhronosGroup/OpenXR-SDK-Source
+  Apache-2.0.
+
+MinHook (Tsuda Kageyu), compiled into xinput1_3.dll
+  https://github.com/TsudaKageyu/minhook
+  BSD 2-Clause. Includes Hacker Disassembler Engine (Vyacheslav Patkov), BSD 2-Clause.
+
+Dear ImGui (Omar Cornut), compiled into xinput1_3.dll, draws the settings menu
+  https://github.com/ocornut/imgui
+  MIT.
+
+Jost font (Owen Earl, indestructible type), compiled into xinput1_3.dll
+  https://github.com/indestructible-type/Jost
+  SIL Open Font License 1.1.
+
+BioshockStreamLimit (Ivan Motiienko), the five places in the game that hold the size limit for streamed textures
+  https://github.com/katsanva/bioshock-stream-limit
+  MIT.
+
+Thanks, no code used:
+  VR-Stereo-Hub, for the notes in bioshock-trilogy-vr (MIT), read as leads.
+  AMD FidelityFX Contrast Adaptive Sharpening, for the idea behind the mild sharpening.
+  SDL and the Linux hid-playstation driver, for facts about PlayStation controller reports.
+
+BioShock belongs to 2K and Take-Two Interactive. This mod contains no game files.
